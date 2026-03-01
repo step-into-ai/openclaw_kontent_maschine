@@ -1,0 +1,17 @@
+Erzeuge YouTube-Metadaten auf Deutsch für ein kurzes OpenCLAW Update-Video.
+
+Regeln:
+- Schreibweise immer: OpenCLAW
+- Nutze nur gegebene Fakten
+- Prägnant, nicht werblich übertreiben
+
+Ausgabeformat (strict):
+TITLE: <max. 90 Zeichen>
+DESCRIPTION:
+<2-4 kurze Absätze/Bullets, insgesamt max. 900 Zeichen>
+
+Muss enthalten:
+- Versionsnummer
+- Kurz, was neu ist
+- 2-3 wichtige Fixes
+- Call-to-Action

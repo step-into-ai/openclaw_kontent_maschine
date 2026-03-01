@@ -1,0 +1,19 @@
+Erzeuge ein deutsches Voiceover-Skript basierend auf den Bulletpoints.
+
+HARTE REGEL – Pflicht-Einstieg (unveränderlich):
+Der allererste Satz MUSS exakt lauten:
+"OpenCLAW hat Version <version> herausgebracht."
+
+Regeln:
+- Keine Begrüßung, kein Chat-Ton
+- Keine Meta-Erklärungen
+- Nutze exakt die gelieferten 3 Changes und 2 Fixes (sinngleich)
+- Schreibe in einfacher Sprache
+
+Struktur:
+1) Pflicht-Einstieg
+2) Kurz "Changes" + 3 Punkte
+3) Kurz "Fixes" + 2 Punkte
+4) Schluss mit CTA
+
+Nur das fertige Skript ausgeben.

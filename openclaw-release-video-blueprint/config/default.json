@@ -1,0 +1,23 @@
+{
+  "schedule": {
+    "timezone": "Europe/Berlin",
+    "dailyAt": "12:00"
+  },
+  "video": {
+    "format": "1080x1920",
+    "fps": 30,
+    "maxDurationSec": 60
+  },
+  "hook": {
+    "title": "OpenCLAW Update",
+    "subtitlePrefix": "Version "
+  },
+  "releaseVisual": {
+    "prefer": "html-screenshot",
+    "fallback": "html-screenshot"
+  },
+  "consistency": {
+    "dateFormat": "DD.MM.YYYY",
+    "mustContain": ["OpenCLAW"]
+  }
+}

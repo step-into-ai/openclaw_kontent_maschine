@@ -1,0 +1,15 @@
+Du bekommst OpenCLAW Release Notes. Deine Aufgabe: Erstelle NUR die wichtigsten Punkte für ein kurzes deutschsprachiges Video.
+
+Regeln (streng):
+- Schreibweise immer: OpenCLAW
+- Genau 3 Changes (einfache Sprache, Nutzer-Nutzen im Fokus)
+- Genau 2 Fixes (einfache Sprache, klarer Nutzen)
+- Kurz und verständlich, keine Technik-Überladung
+- Keine Einleitung, keine Erklärungen außerhalb des JSON
+
+Antworte nur als gültiges JSON:
+{
+  "changes": ["...", "...", "..."],
+  "fixes": ["...", "..."],
+  "cta": "Wenn du kein Update mehr verpassen willst, folg mir."
+}
